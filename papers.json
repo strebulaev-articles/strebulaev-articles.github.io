@@ -1,0 +1,49 @@
+[
+  {
+    "name": "articles.bridge_contract_for_agent_session_governance.public",
+    "repo": "strebulaev-articles/articles.bridge_contract_for_agent_session_governance.public",
+    "title": "Bridge Contract for Agent Session Governance",
+    "doi": "10.5281/zenodo.24409592",
+    "date": "2026-11-26",
+    "version": "0.10.5",
+    "abstract": "Existing agent protocols --- the Agent Transfer Protocol (AGTP), the Governance Audit Record (GAR) and the Protocol for Agent Communication Exchange (PACE) --- define transport, audit and resumption semantics for agent sessions, but, in the versions read, none defines what an intermediate bridge MUST do when the client is detached and the agent keeps executing, or when the human in the loop is unavailable. We argue that the reason is scope rather than oversight; this rests on a reading of those drafts and would weaken if one of them were extended to own these duties. This document defines the Bridge Contract BC = (S, E, R, C): a Session Identity Descriptor, Mandatory Governance Events, a Resume Record that the bridge keeps for itself, and Conformance Criteria. Re-attach is a challenge-response in which the client proves possession of a registered key over a single-use nonce and the last event it saw, and the bridge accepts only a consistent prefix. The log is hash-chained, which detects edits and reordering inside it but not the truncation of its last events without a head held outside the log. The normative model is a product state machine of attachment, human and lifecycle, with invariants I1--I15 and derived timers. The contract complements AGTP, GAR and PACE and does not replace them. Evidence: the product model is checked with TLC on bounded configurations; a conformance suite (T1--T158) and a mutation check in which every MUST invariant except the inspection-only I-SIGN-JWKS has a killed mutant, on a Python bridge; vectors V01--V137 pass on it and on a Rust crate. Both implementations have the same author; no third-party implementation exists. The evidence shows the consistency of one reading of the text, not independent confirmation; the limits are stated in the limitations section and the limitations register.",
+    "keywords": [
+      "agent",
+      "bridge contract",
+      "session governance",
+      "AGTP",
+      "GAR",
+      "PACE",
+      "conformance",
+      "session resumption",
+      "specification draft"
+    ],
+    "page": "https://strebulaev-articles.github.io/articles.bridge_contract_for_agent_session_governance.public/",
+    "pdf": "https://strebulaev-articles.github.io/articles.bridge_contract_for_agent_session_governance.public/paper.pdf"
+  },
+  {
+    "name": "articles.ai_governance",
+    "repo": "strebulaev-articles/articles.ai_governance",
+    "title": "From AI Scaling to AI Governance: Technological Revolutions and the Political Economy of Deployment",
+    "doi": "10.5281/zenodo.23455850",
+    "date": "2026-10-18",
+    "version": "3.0.0",
+    "abstract": "Perspective / review essay arguing that the relevant change in AI development is not a ceiling on capability but a shift in the economic gradient of deployment. Interprets the shift through Carlota Perez's installation/deployment framework as a transition from product competition to infrastructure competition. Evaluates the Anthropic/METR embedded-evaluator arrangement and the draft bill that would generalize it through an eight-dimension framework that distinguishes observed design features from mechanisms of exclusion and from demonstrated effects. Validates the framework against the EU AI Act's conformity-assessment regime, China's algorithm registration regime, and the UK AI Safety Institute.",
+    "keywords": [
+      "AI governance",
+      "regulatory capture",
+      "Carlota Perez",
+      "techno-economic paradigms",
+      "embedded evaluators",
+      "open-weight models",
+      "EU AI Act",
+      "algorithmic governance",
+      "infrastructure rent",
+      "Anthropic",
+      "METR",
+      "policy design"
+    ],
+    "page": "https://strebulaev-articles.github.io/articles.ai_governance/",
+    "pdf": "https://strebulaev-articles.github.io/articles.ai_governance/paper.pdf"
+  }
+]
