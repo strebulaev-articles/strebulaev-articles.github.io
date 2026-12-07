@@ -1,0 +1,33 @@
+{
+  "fetched_at": "2026-12-07T23:27:36Z",
+  "papers": {
+    "10.5281/zenodo.24409592": {
+      "title": "Bridge Contract for Agent Session Governance",
+      "openalex": {
+        "found": true,
+        "openalex_id": "https://openalex.org/W7237357954",
+        "cited_by_count": 0,
+        "citing": []
+      },
+      "datacite": {
+        "citation_count": 0,
+        "view_count": 0,
+        "download_count": 0
+      }
+    },
+    "10.5281/zenodo.23455850": {
+      "title": "From AI Scaling to AI Governance: Technological Revolutions and the Political Economy of Deployment",
+      "openalex": {
+        "found": true,
+        "openalex_id": "https://openalex.org/W7222903851",
+        "cited_by_count": 0,
+        "citing": []
+      },
+      "datacite": {
+        "citation_count": 0,
+        "view_count": 0,
+        "download_count": 0
+      }
+    }
+  }
+}
